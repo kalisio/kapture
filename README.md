@@ -1,13 +1,20 @@
 # kapture
 
 [![Latest Release](https://img.shields.io/github/v/tag/kalisio/kapture?sort=semver&label=latest)](https://github.com/kalisio/kapture/releases)
-[![CI](https://github.com/kalisio/kapture/actions/workflows/main.yaml/badge.svg)](https://github.com/kalisio/kapture/actions/workflows/main.yaml)
-[![Quality Gate Status](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-kapture&metric=alert_status&token=sqb_ce15b40ea4df16b3ab256a57f76ac53f77524677)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-kapture)
-[![Maintainability Issues](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-kapture&metric=software_quality_maintainability_issues&token=sqb_ce15b40ea4df16b3ab256a57f76ac53f77524677)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-kapture)
-[![Coverage](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-kapture&metric=coverage&token=sqb_ce15b40ea4df16b3ab256a57f76ac53f77524677)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-kapture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Capture App Snapshots as a Service**
+
+
+> [!IMPORTANT]
+> This service has moved to the [`service-ekosystem`](https://github.com/kalisio/service-ekosystem) monorepo.
+>
+> Please use and follow the version maintained in [`packages/service-kapture`](https://github.com/kalisio/service-ekosystem/tree/master/packages/service-kapture) from now on.
+>
+> This repository is no longer maintained.
+
+
+<details> <summary>Legacy documentation</summary>
 
 **kapture** is a lightweight service that let you take screenshots.
 
@@ -202,14 +209,19 @@ yarn test
 
 Please read the [Contributing file](./.github/CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
+</details>
+
 ## License
 
-Copyright (c) 2017-20xx Kalisio
+Licensed under the [MIT license](LICENSE.md).
 
-Licensed under the [MIT license](LICENSE).
+Copyright (c) 2017-present [Kalisio](https://kalisio.com)
 
-## Authors
 
-This project is sponsored by 
-
-[![Kalisio](https://s3.eu-central-1.amazonaws.com/kalisioscope/kalisio/kalisio-logo-black-256x84.png)](https://kalisio.com)
+<a href="https://kalisio.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg">
+    <img alt="Kalisio" src="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg" height="96">
+  </picture>
+</a>
